@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8"/>
+  <title>Checkout — اتمام الطلب</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="style/checkout.css">
+</head>
+<body>
+  <h1>Confirm Order</h1>
+
+  <div>
+    <div class="card">
+      <h3>معلومات الزبون</h3>
+        <p>الاسم</p>
+        <input id="custName" placeholder="مثال: محمد بن علي">
+        <p>الرقم</p>
+        <input id="custPhone" placeholder="مثال: 0555123456">
+      
+
+        <p>تريد التوصيل</p>
+      
+      <p>Yes</p>
+      <input type="radio" name="delivery" value="yes" id="delYes">
+      <p>No</p>
+      <input type="radio" name="delivery" value="no" id="delNo" checked>
+
+      <div id="addressBlock" style="display:none" class="addressBlock">
+         <p>العنوان</p>
+          <textarea id="custAddress" rows="3" placeholder="شارع - رقم - حي"></textarea>
+      </div>
+
+      <p>ملاحضة</p>
+        <textarea id="custNote" rows="3"></textarea>
+      
+
+      
+    </div>
+
+    <div class="card">
+      <h3>ملخص الطلب</h3>
+      <div id="orderSummary" class="small"></div>
+      <div id="orderTotal" style="margin-top:8px;font-weight:700"></div>
+      <button class="btn" id="confirmBtn">تأكيد الطلب</button>
+        </div>
+        <div id="notif" class="notif">
+            <div class="notif-text"></div>
+        </div>
+    </div>
+
+
+    
+    
+
+<script src="script/checkout.js"></script>
+</body>
+</html>

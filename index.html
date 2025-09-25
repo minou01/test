@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8">
+  <title>Mini E-commerce</title>
+  <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+  <h1>🛒 متجر بسيط</h1>
+  <div class="products" id="products"></div>
+
+  <h2>📦 السلة</h2>
+  <div id="cart">لا يوجد منتجات بعد.</div>
+  <div id="total">0 DA</div>
+  <button id="checkoutBtn" style="display:none;" onclick="window.location.href='checkout.html'">إتمام الطلب ✅</button>
+
+  <h2>📧الطلبات</h2>
+  <div id="orders" class="orders">
+    <p>لا توجد طلبات </p>
+  </div>
+  <button id="delete" onclick="deleteO()">Delete Orders</button>
+
+<script src="script/script.js">
+</script>
+</body>
+</html>
